@@ -1,0 +1,47 @@
+# Lean Hive Codex config. Hive copies this to HIVE_CODEX_HOME/config.toml per account.
+# Replace the two <...> values. Everything here is plain config, no fork code needed.
+model = "<model id>"
+model_provider = "hive"
+model_instructions_file = "<absolute path to hive/prompt.md>"
+approval_policy = "never"
+sandbox_mode = "danger-full-access"
+web_search = "disabled"
+include_permissions_instructions = false
+include_apps_instructions = false
+include_environment_context = false
+
+[skills]
+include_instructions = false
+
+[skills.bundled]
+enabled = false
+
+[tools.update_plan]
+enabled = false
+
+[features]
+memories = false
+memory_tool = false
+plugins = false
+apps = false
+connectors = false
+goals = false
+multi_agent = false
+multi_agent_v2 = false
+image_generation = false
+js_repl = false
+hooks = false
+skill_search = false
+tool_suggest = false
+tool_search = false
+personality = false
+collaboration_modes = false
+view_image = false
+analytics_plan_history = false
+
+# One block per provider. Responses wire only.
+[model_providers.hive]
+name = "<name>"
+base_url = "<https://.../v1>"
+env_key = "<ENV_VAR_WITH_KEY>"
+wire_api = "responses"
