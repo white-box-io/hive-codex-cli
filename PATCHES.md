@@ -6,10 +6,9 @@ Rule: keep every change here small. List each changed upstream file. Merge a sta
 | File | Change | Why |
 | --- | --- | --- |
 | `codex-rs/cli/Cargo.toml` | binary renamed `codex` to `hive-codex` | never clash with the official Codex install |
-| `codex-rs/utils/home-dir/src/lib.rs` | env `HIVE_CODEX_HOME`, default `~/.hive-codex` (was `CODEX_HOME`, `~/.codex`); unit test updated | own config, auth and history; official Codex untouched |
+| `codex-rs/utils/home-dir/src/lib.rs` | env `HIVE_CODEX_HOME`, default `~/.hive-codex` (was `CODEX_HOME`, `~/.codex`); error text updated | own config, auth and history; official Codex untouched |
 
 ## Known leftovers
-- `--version` still prints `codex-cli`. Error text still says `CODEX_HOME`. Branding later.
 - Windows sandbox helper reads `CODEX_HOME` for a best-effort log (`windows-sandbox-rs/src/setup_provisioning.rs`). Check when the sandbox is used.
 - Chat Completions are not supported upstream (Responses API only).
 
